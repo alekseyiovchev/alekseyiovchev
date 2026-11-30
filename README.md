@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/alekseyiovchev/alekseyiovchev/main/assets/banner-dark.svg#gh-dark-mode-only" alt="Oleksii Iovchev — Backend Lead · Python · Distributed systems · a bit of Rust" width="100%"><img src="https://raw.githubusercontent.com/alekseyiovchev/alekseyiovchev/main/assets/banner-light.svg#gh-light-mode-only" alt="Oleksii Iovchev — Backend Lead · Python · Distributed systems · a bit of Rust" width="100%">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1200&color=8B5CF6&center=true&vCenter=true&width=620&height=44&lines=Backend+Lead+%C2%B7+5%2B+years+in+production;Async+Python+%C2%B7+distributed+systems;Queues%2C+retries+and+idempotency;Observability+and+load+testing;Learning+a+bit+of+Rust+%F0%9F%A6%80" alt="Backend Lead · 5+ years in production · Async Python · distributed systems">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1200&color=8B5CF6&center=true&vCenter=true&width=620&height=44&lines=Backend+Lead+%C2%B7+5%2B+years+in+production;Async+Python+%C2%B7+distributed+systems;Queues%2C+retries+and+idempotency;Observability+and+load+testing;Learning+a+bit+of+Rust+%F0%9F%A6%80" alt="Backend Lead · 6+ years in production · Async Python · distributed systems">
 
 <p>
   <img src="https://img.shields.io/badge/coffee-4%2C812%20cups-7c3aed?style=flat-square&labelColor=1f2937" alt="coffee: 4,812 cups">
@@ -20,7 +20,7 @@
 class BackendEngineer:
     name = "Oleksii Iovchev"
     role = "Backend Lead"
-    experience = "5+ years"
+    experience = "6+ years"
     focus = [
         "system design",
         "distributed systems",
